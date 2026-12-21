@@ -1,0 +1,107 @@
+[
+  {
+    "file": "README.md",
+    "title": "Expert Systems: Principles and Programming",
+    "part": "Start"
+  },
+  {
+    "file": "ch01.md",
+    "title": "01. Expert systems and their boundaries",
+    "part": "Foundation"
+  },
+  {
+    "file": "ch02.md",
+    "title": "02. How to encode knowledge",
+    "part": "Foundation"
+  },
+  {
+    "file": "ch03.md",
+    "title": "03. Getting conclusions from facts",
+    "part": "Foundation"
+  },
+  {
+    "file": "ch04.md",
+    "title": "04. Handling uncertain evidence",
+    "part": "Foundation"
+  },
+  {
+    "file": "ch05.md",
+    "title": "05. Reasoning with partial confidence",
+    "part": "Foundation"
+  },
+  {
+    "file": "ch06.md",
+    "title": "06. Engineering an expert system",
+    "part": "Foundation"
+  },
+  {
+    "file": "ch07.md",
+    "title": "07. First steps in CLIPS",
+    "part": "Production rules"
+  },
+  {
+    "file": "ch08.md",
+    "title": "08. Matching data to rule patterns",
+    "part": "Production rules"
+  },
+  {
+    "file": "ch09.md",
+    "title": "09. Richer rule conditions",
+    "part": "Production rules"
+  },
+  {
+    "file": "ch10.md",
+    "title": "10. Organizing rules and controlling execution",
+    "part": "Production rules"
+  },
+  {
+    "file": "ch11.md",
+    "title": "11. Cost and performance of rule matching",
+    "part": "Production rules"
+  },
+  {
+    "file": "ch12.md",
+    "title": "12. Designing small expert-system applications",
+    "part": "Production rules"
+  },
+  {
+    "file": "chA.md",
+    "title": "Appendix A: Logic identities as tests",
+    "part": "Appendices"
+  },
+  {
+    "file": "chB.md",
+    "title": "Appendix B: Quantifier scope",
+    "part": "Appendices"
+  },
+  {
+    "file": "chC.md",
+    "title": "Appendix C: Set operations in working memory",
+    "part": "Appendices"
+  },
+  {
+    "file": "chD.md",
+    "title": "Appendix D: Historical support and modern documentation",
+    "part": "Appendices"
+  },
+  {
+    "file": "chE.md",
+    "title": "Appendix E: Build a command reference through small trials",
+    "part": "Appendices"
+  },
+  {
+    "file": "chF.md",
+    "title": "Appendix F: Read the grammar structurally",
+    "part": "Appendices"
+  },
+  {
+    "file": "examples.md",
+    "title": "Python and Rust agenda lab",
+    "part": "Lab and sources"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Edition and references",
+    "part": "Lab and sources"
+  }
+]
